@@ -1,1 +1,2 @@
 # odin-recipes
+El día 13/12/2026, se dio inicio al Proyecto: Recetas del curso de fundamentos de The Odin Projects, buscando mejorar y poner en practica lo aprendido en la plataforma, siento que el desarrollo web puede ser mi puerta de inicio para lograr conseguir mi primer trabajo en la industria TIC y así mismo poder mejorar mis conocimientos y adquirir experiencia valiosa para la carrera que me encuentro cursand actualmente finalizado el cuarto semestre de Ingenieria de Software y de Datos de la IU Digital de Antioquia. 
